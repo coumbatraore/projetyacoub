@@ -1,0 +1,16 @@
+.dark{
+    background-color: black;
+    color: white;
+}
+.light{
+    background-color: white;
+    color: black;
+}
+.darkmode {
+    background-color: black;
+    color: white;
+    border : none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
